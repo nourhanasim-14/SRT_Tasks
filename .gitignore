@@ -1,3 +1,8 @@
 build/
 install/
 log/
+
+docs/videos/
+*.mp4
+*.webm
+*.mkv

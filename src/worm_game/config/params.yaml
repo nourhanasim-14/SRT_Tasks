@@ -1,0 +1,17 @@
+game_manager:
+  ros__parameters:
+    eating_distance: 0.6
+    wall_margin: 0.4
+    world_size: 11.0
+    tail_spacing: 8
+    self_hit_distance: 0.35
+
+hunt_server:
+  ros__parameters:
+    linear_gain: 1.5
+    angular_gain: 6.0
+    max_speed: 3.0
+
+hunt_client:
+  ros__parameters:
+    tolerance: 0.3
