@@ -67,8 +67,6 @@ Loaded from `src/worm_game/config/params.yaml`:
 - `hunt_server`: `linear_gain`, `angular_gain`, `max_speed`
 - `hunt_client`: `tolerance`
 
-## Demo
-- Game video: PASTE_LINK_HERE
-- Code review video: PASTE_LINK_HERE
+
 
 Screenshots and the `rqt_graph` image are in `docs/pictures/`. Notes on exploring turtlesim are in `docs/notes.md`.
